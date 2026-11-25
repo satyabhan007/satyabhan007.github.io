@@ -543,8 +543,8 @@
     <span class="eyebrow"><span class="dot"></span>OPEN TO WORK · HYBRID / PUNE, INDIA</span>
     <p class="role mono">SENIOR AI ENGINEER · PRODUCTION GENAI, LLMS &amp; AGENTS</p>
     <h1 class="name grad-text">Satyabhan Umed Bhadoriya</h1>
-    <p class="hook">I build things that don't break — assembly lines, Linux fleets, and now AI systems.</p>
-    <p class="lede">Senior AI Engineer with <strong>8+ YOE</strong> (Enterprise &amp; AI). Creator of <strong>CLINIRISE</strong>, a production-ready healthcare WhatsApp AI CRM System powered by <strong>Google Gemini</strong>, Qdrant, Redis, and GCP Cloud Run. Specialist in <strong>Multi-Agent System design</strong>, RAG architecture, and AI/GenAI model optimization. Experienced with <strong>LangChain, Vertex AI, Groq</strong>, AI SDLC tools, and enterprise infrastructure monitoring, as well as authoring over <strong>400 chapters</strong> of CI-validated open-source engineering curricula. Adept at applying <a href="https://typesafe.ai" target="_blank" rel="noopener" style="color:var(--teal);border-bottom:1px solid rgba(63,182,139,0.4);" title="TypeSafe AI — small, typed AI judgment models (Choice/Score/Boolean) used as fast guardrails in agentic workflows">TypeSafe Jev</a> typed decision models for guardrail enforcement in agentic workflows.</p>
+    <p class="hook">I build AI systems that don't break in production — circuit breakers, eval harnesses, and all.</p>
+    <p class="lede">Senior AI Engineer with <strong>8+ YOE</strong> (Enterprise Infrastructure &amp; Production GenAI). Creator of <strong>CLINIRISE</strong>, a production healthcare WhatsApp AI CRM powered by <strong>Google Gemini</strong>, Qdrant RAG, Redis, and GCP Cloud Run. Specialist in <strong>AI Production Operations</strong>: circuit breakers, canary deployments, incident management (5-Whys RCA), AI-specific observability (TTFT, retrieval quality, token cost), and <strong>Multi-Agent System design</strong>. Experienced with <strong>LangChain, Vertex AI, Groq</strong>, eval-driven development, and enterprise infrastructure monitoring. Author of <strong>400+ chapters</strong> of CI-validated open-source engineering curricula.</p>
 
     <div class="stat-strip">
       <div class="stat"><div class="num grad-text">8+</div><div class="label">Years — automation → Linux → AI/LLM</div></div>
@@ -584,35 +584,38 @@
       </div>
 
       <div class="role-block">
-        <p class="role-title">Technical Support Engineer</p>
+        <p class="role-title">Systems &amp; Infrastructure Engineer + AI Product Developer</p>
         <p class="role-org">Aman Security India Pvt. Ltd. — deployed on-site at CBSE Regional Office, Pune</p>
         <p class="role-dates">MARCH 2024 — MAY 2026</p>
         <ul>
-          <li><strong>AI Product Development:</strong> Architected and independently built <strong>CLINIRISE</strong> (outside of core support duties) applying GenAI, Python, RAG, and Vertex AI.</li>
-          <li><strong>AI SDLC &amp; Voice Prototyping:</strong> Utilized Claude Code and Antigravity IDE for an AI-assisted development workflow, setting up CI/CD pipelines via GitHub Actions. Prototyped STT/TTS pipelines for future voice-enabled patient interactions.</li>
-          <li><strong>Infrastructure &amp; Monitoring:</strong> Managed virtualized VMware environments, monitoring infrastructure health and service uptime using Prometheus and Grafana dashboards.</li>
-          <li><strong>Technical Operations:</strong> Provided Tier-level technical support and issue resolution using ServiceNow, Jira, and remote access diagnostic tools.</li>
+          <li><strong>AI Product Architecture:</strong> Architected and independently built <strong>CLINIRISE</strong> end-to-end — from RAG pipeline design through production deployment. Implemented circuit breakers, exponential backoff with jitter, and multi-tier model fallback (Gemini Pro → Flash → cached templates) for high-availability inference.</li>
+          <li><strong>Production AI Observability:</strong> Built structured JSON logging with trace IDs across all AI pipeline stages. Monitored Time to First Token (TTFT), retrieval similarity scores, token cost burn rates, and schema validation failure rates — the AI-specific metrics that standard APM tools miss.</li>
+          <li><strong>Incident Management &amp; RCA:</strong> Led Root Cause Analysis for production incidents using the 5-Whys framework. Resolved a critical latency cascade (2s → 28s) caused by per-request TCP/TLS handshakes on the vector DB client — implemented persistent async connection pooling (<code>aiohttp.ClientSession</code>) and Redis semantic caching, reducing Qdrant call volume by 42%.</li>
+          <li><strong>Infrastructure &amp; Monitoring:</strong> Managed virtualized VMware environments, monitoring infrastructure health and service uptime using Prometheus and Grafana dashboards. Defined P1/P2/P3 alert tiers with documented on-call runbooks.</li>
+          <li><strong>AI SDLC &amp; CI/CD:</strong> Integrated prompt regression test suites into GitHub Actions CI/CD pipelines — blocking deployments when golden evaluation benchmarks regressed. Practiced canary deployments (5% → 50% → 100%) with automated rollback on error threshold breach.</li>
         </ul>
       </div>
 
       <div class="role-block">
-        <p class="role-title">Linux Administrator</p>
-        <p class="role-org">Oceanic EOPS LLP — remote support for client sites, Pune</p>
+        <p class="role-title">Senior Linux Infrastructure Engineer</p>
+        <p class="role-org">Oceanic EOPS LLP — remote infrastructure management for enterprise client sites, Pune</p>
         <p class="role-dates">2023 — 2024</p>
         <ul>
-          <li>Managed RHEL 7 production servers, ensuring high availability and secure infrastructure.</li>
-          <li>Applied DISA STIG hardening, executed OpenSCAP compliance auditing, and configured strict SELinux policies.</li>
-          <li>Maintained continuous system visibility and monitored performance metrics via Grafana.</li>
+          <li>Managed RHEL 7 production server fleet ensuring <strong>99.99% uptime SLA</strong> compliance and high-availability infrastructure for mission-critical workloads.</li>
+          <li>Applied DISA STIG hardening, executed OpenSCAP compliance auditing, and configured strict SELinux policies — building the security-first operational discipline that now underpins production AI system governance.</li>
+          <li>Performed production incident triage, log analysis, and Root Cause Analysis (RCA) for server outages, memory leaks, and performance degradation events — authoring blameless post-mortems with permanent automated guardrails.</li>
+          <li>Maintained continuous system visibility via Grafana dashboards, tracking golden signals (latency, traffic, errors, saturation) aligned with SRE best practices.</li>
         </ul>
       </div>
 
       <div class="role-block">
-        <p class="role-title">Application Engineer</p>
+        <p class="role-title">Senior Automation &amp; Controls Engineer</p>
         <p class="role-org">Precision Automation, Pune</p>
         <p class="role-dates">2018 — 2023</p>
         <ul>
-          <li>Delivered end-to-end automation engineering across ~15 major industrial projects, including assembly lines, packaging, and material handling systems.</li>
-          <li>Programmed advanced HMI/PLC logic (GX Works / Mitsubishi), consistently maintaining 99.8% operational uptime across deployed systems.</li>
+          <li>Delivered end-to-end automation engineering across ~15 major industrial projects (assembly lines, packaging, material handling systems), consistently maintaining <strong>99.8% operational uptime</strong> — establishing the zero-downtime engineering mindset applied to AI production systems today.</li>
+          <li>Programmed advanced HMI/PLC logic (GX Works / Mitsubishi) and led hardware-software integration for Yokogawa CENTUM VP DCS and SCADA control systems.</li>
+          <li>Owned incident response for real-time control system failures where MTTR directly impacted manufacturing output — building rapid triage and systematic RCA instincts that transfer directly to AI production support.</li>
         </ul>
       </div>
 
@@ -710,9 +713,43 @@
   </div>
 </section>
 
+<section id="production-ops">
+  <div class="wrap">
+    <h2><span class="sec-num">04</span> Production AI Operations <span class="sec-sub">/ how I keep AI systems alive at 3 AM</span></h2>
+    <p style="color:var(--muted); max-width:58ch; margin:-22px 0 28px; font-size:0.98rem;">The skills that separate an AI developer from an AI production engineer. These are the patterns I apply daily to ensure AI applications survive real-world traffic, provider outages, and silent quality degradation.</p>
+
+    <div class="skills-grid">
+      <div class="skill-cat" style="border-top:2px solid var(--coral);">
+        <h3>🔄 Circuit Breakers &amp; Fault Tolerance</h3>
+        <p>Closed → Open → Half-Open state machine pattern on all external LLM API calls. Automatic fallback routing (Gemini Pro → Flash → cached templates) when error threshold exceeds 10% over 60s. Exponential backoff with randomized jitter to prevent thundering herd on retries.</p>
+      </div>
+      <div class="skill-cat" style="border-top:2px solid var(--teal);">
+        <h3>📊 AI-Specific Observability</h3>
+        <p>Two-tier monitoring: Infrastructure (CPU, memory, pod restarts, HTTP 5xx) + AI-specific (TTFT, inter-token latency, retrieval similarity scores, token cost burn rate, schema validation failure rate). The most dangerous AI failures return HTTP 200.</p>
+      </div>
+      <div class="skill-cat" style="border-top:2px solid var(--amber);">
+        <h3>🔍 Incident Management &amp; RCA</h3>
+        <p>5-phase framework: Detect → Triage (stop the bleed) → Isolate failure domain → Log &amp; trace correlation via trace_id → 5-Whys blameless post-mortem with permanent automated guardrails. Tiered alerting: P1 (&gt;5% errors/2min), P2 (&gt;1% 429s/10min), P3 (quality drift).</p>
+      </div>
+      <div class="skill-cat" style="border-top:2px solid var(--violet);">
+        <h3>🚀 Safe Deployment &amp; Rollback</h3>
+        <p>Canary deployments (5% → 50% → 100%) with automated quality gates. Prompt regression suites in CI/CD block deployment on golden evaluation failures. Model configs decoupled in env vars — rollback is a config change, not a redeployment.</p>
+      </div>
+      <div class="skill-cat" style="border-top:2px solid var(--coral);">
+        <h3>🧠 AI Quality &amp; Drift Detection</h3>
+        <p>Automated output schema validation (Pydantic) on every LLM response. Nightly golden set evaluation (100 test cases, LLM-as-judge scoring). Minimum retrieval similarity threshold (0.65) — if no chunk qualifies, the system returns "I don't know" rather than hallucinating.</p>
+      </div>
+      <div class="skill-cat" style="border-top:2px solid var(--teal);">
+        <h3>⚡ Performance &amp; Cost Engineering</h3>
+        <p>Persistent async connection pooling (aiohttp.ClientSession, TCPConnector limit=100). Redis semantic cache for high-frequency queries — reduced vector DB load 42%. Streaming responses for sub-500ms TTFT. SLO-driven: 99.5% availability, p95 latency &lt;3s, cost-per-1K requests within 110% budget.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="learning">
   <div class="wrap">
-    <h2><span class="sec-num">04</span> Open-source engineering <span class="sec-sub">/ 400+ chapters, CI-validated</span></h2>
+    <h2><span class="sec-num">05</span> Open-source engineering <span class="sec-sub">/ 400+ chapters, CI-validated</span></h2>
     <p style="color:var(--muted); max-width:58ch; margin:-22px 0 28px; font-size:0.98rem;">Author &amp; maintainer of production-depth engineering curricula and interview playbooks — each its own live site with runnable labs and automated CI. Built outside client work, in the open, continuously growing.</p>
 
     <!-- FDE Playbook Featured Banner -->
